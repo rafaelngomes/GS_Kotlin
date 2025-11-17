@@ -54,5 +54,13 @@ Este projeto contém:
 ---
 
 ## 🧭 Navegação entre Telas
-A navegação foi implementada utilizando **Navigation Compose**, seguindo a seguinte estrutura:
 
+Tela de login: ![TeladeLoginCaptura de tela 2025-11-17 201637.png](app/src/main/assets/TeladeLoginCaptura%20de%20tela%202025-11-17%20201637.png)
+
+Tela de login com o user e senha errados: ![TelacomusuarioesenhaerradoCaptura de tela 2025-11-17 203832.png](app/src/main/assets/TelacomusuarioesenhaerradoCaptura%20de%20tela%202025-11-17%20203832.png)
+
+Tela de menu: ![telademenuCaptura de tela 2025-11-17 203911.png](app/src/main/assets/telademenuCaptura%20de%20tela%202025-11-17%20203911.png)
+
+Calculo IMC: ![calculoIMCCaptura de tela 2025-11-17 203950.png](app/src/main/assets/calculoIMCCaptura%20de%20tela%202025-11-17%20203950.png)
+
+Tela da equipe: ![teladeequipeCaptura de tela 2025-11-17 204015.png](app/src/main/assets/teladeequipeCaptura%20de%20tela%202025-11-17%20204015.png)
